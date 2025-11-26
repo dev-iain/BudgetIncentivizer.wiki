@@ -3,8 +3,8 @@ Welcome to the BudgetIncentivizer wiki!
 
 ***
 
-> Weekly tasks
-> In-depth stats analysis
-> Note Section
-> History for previous weeks
-> More to come!
+* Weekly tasks <br>
+* In-depth stats analysis <br>
+* Note section <br>
+* History for previous weeks <br>
+* More to come! <br>
