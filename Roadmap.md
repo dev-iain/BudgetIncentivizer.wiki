@@ -1,4 +1,5 @@
-Welcome to the BudgetIncentivizer wiki! 
+Welcome to the BudgetIncentivizer wiki! Originally started as a simple project for my Mom for budgeting, this has spiraled into a full-scale project that I've loved working on!
+***
 # Planned Features
 
 ***
