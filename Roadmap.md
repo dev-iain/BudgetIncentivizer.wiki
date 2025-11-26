@@ -2,8 +2,6 @@ Welcome to the BudgetIncentivizer wiki! Originally started as a simple project f
 ***
 # Planned Features
 
-***
-
 * Weekly tasks <br>
 * In-depth stats analysis <br>
 * Note section <br>
